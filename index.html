@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SBA TASKMANAGEMEMT 4</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="app.js" defer></script>
+
+</head>
+
+<body>
+  <h1>Task Management App</h1>
+</body>
+
+<div>
+
+  <input id="taskNam" type="text" placeholder="Task name" />
+  <input id="taskCat"" type=" text" placeholder="Category" />
+  <input id="taskDeadLine" type="date" />
+
+  <select id="taskStatus">
+    <option value="In Progress">In Progress</option>
+    <option value="Completed">Completed</option>
+  </select>
+  <button id="addTaskButton">Add Task</button>
+
+</div>
+
+
+<div>
+
+  <select id="filterStatus">
+    <option value="all">All Status</option>
+    <option value="In Progress">In Progress</option>
+    <option value="Completed">Completed</option>
+    <option value="Overdue">Overdue</option>
+  </select>
+
+  <input id="filterCategory" type="text" placeholder="Category filter" />
+  <button id="filterButton">Filter</button>
+  <button id="clearFilterButton">Clear</button>
+
+</div>
+
+<h2>Tasks (<span id="counter">0</span>)</h2> 
+<ul id="taskList"></ul>
+</body>
+
+</html>

@@ -1,0 +1,71 @@
+body, h1, h2, ul, li, button, input, select {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background: #0d0d0d;        
+  color: #fff;            
+  padding: 20px;
+}
+
+h1 {
+  color: hotpink;
+  text-align: center;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+  text-shadow: 0 0 10px hotpink, 0 0 20px deeppink;
+}
+
+h2 {
+  margin-top: 20px;
+  color: #ffb6c1;
+  text-shadow: 0 0 5px hotpink;
+}
+input, select {
+  padding: 8px;
+  margin: 5px;
+  border: 2px solid hotpink;
+  border-radius: 6px;
+  background: #1a1a1a;
+  color: #fff;
+}
+
+button {
+  padding: 8px 12px;
+  margin: 5px;
+  background: hotpink;
+  border: none;
+  border-radius: 6px;
+  color: #0d0d0d;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.3s;
+}
+button:hover {
+  background: deeppink;
+  transform: scale(1.05); 
+  /* 
+  // remember scale is percentage but i cann use decimal.code changes size when I put my mouse over it */
+}
+
+ul#taskList {
+  list-style: none; 
+  margin-top: 15px;
+  padding: 0;
+}
+
+ul#taskList li {
+  background: #1a1a1a;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 6px;
+  border-left: 4px solid hotpink;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
